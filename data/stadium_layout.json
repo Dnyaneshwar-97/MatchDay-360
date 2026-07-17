@@ -1,0 +1,355 @@
+{
+  "stadium_name": "MetLife Stadium",
+  "capacity": 82500,
+  "nodes": [
+    {
+      "id": "Gate A",
+      "label": "Gate A (West)",
+      "x": 100,
+      "y": 50,
+      "type": "gate",
+      "accessible": true,
+      "description": "Main west entrance, serves Sections A and VIP"
+    },
+    {
+      "id": "Gate B",
+      "label": "Gate B (North)",
+      "x": 400,
+      "y": 50,
+      "type": "gate",
+      "accessible": true,
+      "description": "North entrance, general admission and Section B"
+    },
+    {
+      "id": "Gate C",
+      "label": "Gate C (East)",
+      "x": 700,
+      "y": 50,
+      "type": "gate",
+      "accessible": true,
+      "description": "East entrance, serves Section C"
+    },
+    {
+      "id": "Lobby",
+      "label": "Main Lobby",
+      "x": 400,
+      "y": 200,
+      "type": "hall",
+      "accessible": true,
+      "description": "Central hub connecting all stadium areas"
+    },
+    {
+      "id": "Food Court A",
+      "label": "Food Court A (West Wing)",
+      "x": 150,
+      "y": 300,
+      "type": "food",
+      "accessible": true,
+      "description": "West wing food area with international cuisine"
+    },
+    {
+      "id": "Food Court B",
+      "label": "Food Court B (East Wing)",
+      "x": 650,
+      "y": 300,
+      "type": "food",
+      "accessible": true,
+      "description": "East wing food area with local specialties"
+    },
+    {
+      "id": "Restroom",
+      "label": "Central Restrooms",
+      "x": 350,
+      "y": 320,
+      "type": "facility",
+      "accessible": true,
+      "description": "Main restroom facilities with accessible stalls"
+    },
+    {
+      "id": "Medical",
+      "label": "Medical Station",
+      "x": 500,
+      "y": 320,
+      "type": "facility",
+      "accessible": true,
+      "description": "First aid and emergency medical services"
+    },
+    {
+      "id": "Section A",
+      "label": "Section A (West Stand)",
+      "x": 150,
+      "y": 500,
+      "type": "seating",
+      "accessible": true,
+      "description": "West stand seating, rows A-J, premium views"
+    },
+    {
+      "id": "Section B",
+      "label": "Section B (North Stand)",
+      "x": 400,
+      "y": 500,
+      "type": "seating",
+      "accessible": true,
+      "description": "North stand seating, rows A-J, central views"
+    },
+    {
+      "id": "Section C",
+      "label": "Section C (East Stand)",
+      "x": 650,
+      "y": 500,
+      "type": "seating",
+      "accessible": true,
+      "description": "East stand seating, rows A-J, economy"
+    },
+    {
+      "id": "VIP",
+      "label": "VIP Lounge",
+      "x": 400,
+      "y": 620,
+      "type": "vip",
+      "accessible": true,
+      "description": "Exclusive VIP area with premium amenities"
+    },
+    {
+      "id": "Exit",
+      "label": "Main Exit",
+      "x": 400,
+      "y": 740,
+      "type": "exit",
+      "accessible": true,
+      "description": "Primary stadium exit to parking and transit"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Gate A",
+      "target": "Lobby",
+      "weight": 45,
+      "distance": 80,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Main corridor from Gate A to Lobby"
+    },
+    {
+      "source": "Gate B",
+      "target": "Lobby",
+      "weight": 30,
+      "distance": 50,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Direct path from Gate B to Lobby"
+    },
+    {
+      "source": "Gate C",
+      "target": "Lobby",
+      "weight": 45,
+      "distance": 80,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Main corridor from Gate C to Lobby"
+    },
+    {
+      "source": "Gate A",
+      "target": "Food Court A",
+      "weight": 35,
+      "distance": 55,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Direct path from Gate A to Food Court A"
+    },
+    {
+      "source": "Gate C",
+      "target": "Food Court B",
+      "weight": 35,
+      "distance": 55,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Direct path from Gate C to Food Court B"
+    },
+    {
+      "source": "Lobby",
+      "target": "Food Court A",
+      "weight": 40,
+      "distance": 65,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Left wing corridor to Food Court A"
+    },
+    {
+      "source": "Lobby",
+      "target": "Food Court B",
+      "weight": 40,
+      "distance": 65,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Right wing corridor to Food Court B"
+    },
+    {
+      "source": "Lobby",
+      "target": "Restroom",
+      "weight": 20,
+      "distance": 30,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Short walk to central restrooms"
+    },
+    {
+      "source": "Lobby",
+      "target": "Medical",
+      "weight": 25,
+      "distance": 35,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Path to medical station"
+    },
+    {
+      "source": "Restroom",
+      "target": "Medical",
+      "weight": 15,
+      "distance": 20,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Adjacent facilities connection"
+    },
+    {
+      "source": "Food Court A",
+      "target": "Section A",
+      "weight": 60,
+      "distance": 100,
+      "stairs": true,
+      "ramp": false,
+      "elevator": false,
+      "description": "Stairs from Food Court A down to Section A"
+    },
+    {
+      "source": "Food Court A",
+      "target": "Section A",
+      "weight": 75,
+      "distance": 120,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Accessible ramp from Food Court A to Section A"
+    },
+    {
+      "source": "Lobby",
+      "target": "Section B",
+      "weight": 55,
+      "distance": 90,
+      "stairs": true,
+      "ramp": false,
+      "elevator": false,
+      "description": "Stairs from Lobby down to Section B"
+    },
+    {
+      "source": "Lobby",
+      "target": "Section B",
+      "weight": 70,
+      "distance": 110,
+      "stairs": false,
+      "ramp": true,
+      "elevator": true,
+      "description": "Elevator access from Lobby to Section B"
+    },
+    {
+      "source": "Food Court B",
+      "target": "Section C",
+      "weight": 60,
+      "distance": 100,
+      "stairs": true,
+      "ramp": false,
+      "elevator": false,
+      "description": "Stairs from Food Court B down to Section C"
+    },
+    {
+      "source": "Food Court B",
+      "target": "Section C",
+      "weight": 75,
+      "distance": 120,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Accessible ramp from Food Court B to Section C"
+    },
+    {
+      "source": "Section A",
+      "target": "VIP",
+      "weight": 50,
+      "distance": 70,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Corridor from Section A to VIP Lounge"
+    },
+    {
+      "source": "Section B",
+      "target": "VIP",
+      "weight": 35,
+      "distance": 50,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Direct access from Section B to VIP"
+    },
+    {
+      "source": "Section C",
+      "target": "VIP",
+      "weight": 50,
+      "distance": 70,
+      "stairs": false,
+      "ramp": false,
+      "elevator": false,
+      "description": "Corridor from Section C to VIP Lounge"
+    },
+    {
+      "source": "Section A",
+      "target": "Exit",
+      "weight": 70,
+      "distance": 110,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Section A exit route with ramp access"
+    },
+    {
+      "source": "Section B",
+      "target": "Exit",
+      "weight": 60,
+      "distance": 90,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Section B primary exit route"
+    },
+    {
+      "source": "Section C",
+      "target": "Exit",
+      "weight": 70,
+      "distance": 110,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Section C exit route with ramp access"
+    },
+    {
+      "source": "VIP",
+      "target": "Exit",
+      "weight": 45,
+      "distance": 60,
+      "stairs": false,
+      "ramp": true,
+      "elevator": false,
+      "description": "Dedicated VIP exit path"
+    }
+  ]
+}

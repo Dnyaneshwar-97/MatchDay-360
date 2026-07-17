@@ -1,0 +1,20 @@
+{
+  "facts": [
+    {"fact": "The FIFA World Cup 2026 will be the first to feature 48 teams, expanding from the traditional 32-team format.", "category": "FIFA 2026"},
+    {"fact": "The tournament will span 3 countries — USA, Canada, and Mexico — making it the first tri-hosted World Cup.", "category": "FIFA 2026"},
+    {"fact": "A total of 104 matches will be played across 16 host cities over 39 days.", "category": "FIFA 2026"},
+    {"fact": "MetLife Stadium in East Rutherford, NJ will host the FIFA World Cup 2026 Final.", "category": "FIFA 2026"},
+    {"fact": "Over 5.4 billion viewers watched the 2022 FIFA World Cup in Qatar, making it the most-watched sporting event ever.", "category": "FIFA"},
+    {"fact": "Brazil holds the record for most World Cup titles with 5 victories (1958, 1962, 1970, 1994, 2002).", "category": "Records"},
+    {"fact": "The fastest goal in World Cup history was scored by Hakan Şükür of Turkey in 11 seconds against South Korea in 2002.", "category": "Records"},
+    {"fact": "Miroslav Klose holds the record for most World Cup goals ever with 16, achieved across four tournaments.", "category": "Records"},
+    {"fact": "The 2026 World Cup qualifying process included 211 FIFA member associations — more than any previous edition.", "category": "FIFA 2026"},
+    {"fact": "The FIFA World Cup trophy, made of 18-carat gold, weighs 6.175 kg and depicts two human figures holding up the Earth.", "category": "FIFA"},
+    {"fact": "The first FIFA World Cup was held in Uruguay in 1930, with 13 participating teams.", "category": "History"},
+    {"fact": "Germany and Brazil have the most World Cup appearances, each participating in every tournament since its inception.", "category": "History"},
+    {"fact": "The 2026 World Cup will feature a new group stage format with 12 groups of 4 teams each.", "category": "FIFA 2026"},
+    {"fact": "Canada will host its first-ever World Cup matches in 2026, at venues in Toronto and Vancouver.", "category": "FIFA 2026"},
+    {"fact": "Mexico's Estadio Azteca will become the first venue to host three World Cup tournaments (1970, 1986, 2026).", "category": "FIFA 2026"},
+    {"fact": "Smart stadium technology at FIFA 2026 venues will include AI-powered crowd management, 5G connectivity, and real-time analytics.", "category": "Technology"}
+  ]
+}

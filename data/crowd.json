@@ -1,0 +1,43 @@
+{
+  "gates": {
+    "Gate A": 65,
+    "Gate B": 45,
+    "Gate C": 72
+  },
+  "food_courts": {
+    "Food Court A": 58,
+    "Food Court B": 42
+  },
+  "exits": {
+    "Exit North": 35,
+    "Exit South": 50,
+    "Exit East": 28,
+    "Exit West": 62
+  },
+  "sections": {
+    "Section A": 78,
+    "Section B": 85,
+    "Section C": 70,
+    "VIP": 55
+  },
+  "restrooms": {
+    "Lobby Restroom": 40,
+    "Gate A Restroom": 55,
+    "Gate C Restroom": 30
+  },
+  "time_of_day_multipliers": {
+    "3_hours_before": 0.3,
+    "2_hours_before": 0.5,
+    "1_hour_before": 0.8,
+    "30_min_before": 1.0,
+    "kickoff": 0.9,
+    "halftime": 0.7,
+    "post_match": 0.95
+  },
+  "weather_adjustments": {
+    "sunny": 0,
+    "rainy": -10,
+    "hot": -5,
+    "cold": -8
+  }
+}

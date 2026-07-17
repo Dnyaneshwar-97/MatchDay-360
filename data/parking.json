@@ -1,0 +1,81 @@
+{
+  "lots": [
+    {
+      "id": "P1",
+      "name": "Parking Lot P1 (North)",
+      "total_capacity": 500,
+      "available": 85,
+      "price": "$45",
+      "distance_to_stadium": "200m",
+      "nearest_gate": "Gate B",
+      "ev_charging": false,
+      "accessible_spots": 25,
+      "coordinates": {
+        "lat": 40.8145,
+        "lng": -74.0742
+      },
+      "features": ["Covered parking", "Security cameras", "Shuttle to gate"]
+    },
+    {
+      "id": "P2",
+      "name": "Parking Lot P2 (West)",
+      "total_capacity": 750,
+      "available": 120,
+      "price": "$40",
+      "distance_to_stadium": "350m",
+      "nearest_gate": "Gate A",
+      "ev_charging": false,
+      "accessible_spots": 35,
+      "coordinates": {
+        "lat": 40.8128,
+        "lng": -74.0785
+      },
+      "features": ["Open-air", "Well-lit", "Direct walkway to Gate A"]
+    },
+    {
+      "id": "P3",
+      "name": "Parking Lot P3 (East)",
+      "total_capacity": 600,
+      "available": 210,
+      "price": "$35",
+      "distance_to_stadium": "500m",
+      "nearest_gate": "Gate C",
+      "ev_charging": true,
+      "accessible_spots": 30,
+      "coordinates": {
+        "lat": 40.8138,
+        "lng": -74.0698
+      },
+      "features": ["EV charging stations", "Covered walkway", "Family parking zone"]
+    },
+    {
+      "id": "P4",
+      "name": "Parking Lot P4 (South)",
+      "total_capacity": 400,
+      "available": 45,
+      "price": "$50",
+      "distance_to_stadium": "150m",
+      "nearest_gate": "Exit",
+      "ev_charging": true,
+      "accessible_spots": 20,
+      "coordinates": {
+        "lat": 40.8110,
+        "lng": -74.0745
+      },
+      "features": ["VIP parking", "EV charging", "Valet available", "Premium location"]
+    }
+  ],
+  "shuttle_service": {
+    "frequency_minutes": 10,
+    "operating_hours": "4 hours before to 2 hours after match",
+    "stops": ["P2", "P3", "Transit Hub", "Gate B"],
+    "wheelchair_accessible": true
+  },
+  "tips": [
+    "Pre-book parking online for guaranteed spots and discounted rates",
+    "Arrive at least 90 minutes before kickoff for stress-free parking",
+    "P3 offers the most available spots and EV charging stations",
+    "Use the free shuttle from P2 and P3 to avoid the walk",
+    "Accessible parking is available in all lots — look for blue-marked zones"
+  ]
+}

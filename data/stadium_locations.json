@@ -1,0 +1,167 @@
+{
+  "tournament": "FIFA World Cup 2026",
+  "host_countries": ["United States", "Canada", "Mexico"],
+  "total_venues": 16,
+  "stadiums": [
+    {
+      "name": "MetLife Stadium",
+      "city": "East Rutherford, NJ",
+      "country": "United States",
+      "capacity": 82500,
+      "coordinates": { "lat": 40.8128, "lng": -74.0742 },
+      "role": "Final venue",
+      "surface": "Artificial turf (FieldTurf)",
+      "opened": 2010
+    },
+    {
+      "name": "AT&T Stadium",
+      "city": "Arlington, TX",
+      "country": "United States",
+      "capacity": 80000,
+      "coordinates": { "lat": 32.7473, "lng": -97.0945 },
+      "role": "Semi-final venue",
+      "surface": "Artificial turf",
+      "opened": 2009
+    },
+    {
+      "name": "SoFi Stadium",
+      "city": "Inglewood, CA",
+      "country": "United States",
+      "capacity": 70240,
+      "coordinates": { "lat": 33.9535, "lng": -118.3392 },
+      "role": "Semi-final venue",
+      "surface": "Artificial turf",
+      "opened": 2020
+    },
+    {
+      "name": "Hard Rock Stadium",
+      "city": "Miami Gardens, FL",
+      "country": "United States",
+      "capacity": 64767,
+      "coordinates": { "lat": 25.9580, "lng": -80.2389 },
+      "role": "Quarter-final venue",
+      "surface": "Natural grass",
+      "opened": 1987
+    },
+    {
+      "name": "NRG Stadium",
+      "city": "Houston, TX",
+      "country": "United States",
+      "capacity": 72220,
+      "coordinates": { "lat": 29.6847, "lng": -95.4107 },
+      "role": "Quarter-final venue",
+      "surface": "Natural grass",
+      "opened": 2002
+    },
+    {
+      "name": "Mercedes-Benz Stadium",
+      "city": "Atlanta, GA",
+      "country": "United States",
+      "capacity": 71000,
+      "coordinates": { "lat": 33.7554, "lng": -84.4010 },
+      "role": "Quarter-final venue",
+      "surface": "Artificial turf (FieldTurf)",
+      "opened": 2017
+    },
+    {
+      "name": "Lincoln Financial Field",
+      "city": "Philadelphia, PA",
+      "country": "United States",
+      "capacity": 69176,
+      "coordinates": { "lat": 39.9008, "lng": -75.1675 },
+      "role": "Group stage venue",
+      "surface": "Natural grass",
+      "opened": 2003
+    },
+    {
+      "name": "Lumen Field",
+      "city": "Seattle, WA",
+      "country": "United States",
+      "capacity": 68740,
+      "coordinates": { "lat": 47.5952, "lng": -122.3316 },
+      "role": "Group stage venue",
+      "surface": "Artificial turf (FieldTurf)",
+      "opened": 2002
+    },
+    {
+      "name": "Gillette Stadium",
+      "city": "Foxborough, MA",
+      "country": "United States",
+      "capacity": 65878,
+      "coordinates": { "lat": 42.0909, "lng": -71.2643 },
+      "role": "Group stage venue",
+      "surface": "Artificial turf (FieldTurf)",
+      "opened": 2002
+    },
+    {
+      "name": "Arrowhead Stadium",
+      "city": "Kansas City, MO",
+      "country": "United States",
+      "capacity": 76416,
+      "coordinates": { "lat": 39.0489, "lng": -94.4839 },
+      "role": "Group stage venue",
+      "surface": "Natural grass",
+      "opened": 1972
+    },
+    {
+      "name": "Levi's Stadium",
+      "city": "Santa Clara, CA",
+      "country": "United States",
+      "capacity": 68500,
+      "coordinates": { "lat": 37.4033, "lng": -121.9694 },
+      "role": "Group stage venue",
+      "surface": "Natural grass",
+      "opened": 2014
+    },
+    {
+      "name": "BMO Field",
+      "city": "Toronto, ON",
+      "country": "Canada",
+      "capacity": 45500,
+      "coordinates": { "lat": 43.6332, "lng": -79.4186 },
+      "role": "Group stage venue",
+      "surface": "Natural grass",
+      "opened": 2007
+    },
+    {
+      "name": "BC Place",
+      "city": "Vancouver, BC",
+      "country": "Canada",
+      "capacity": 54500,
+      "coordinates": { "lat": 49.2768, "lng": -123.1118 },
+      "role": "Group stage venue",
+      "surface": "Artificial turf (FieldTurf)",
+      "opened": 1983
+    },
+    {
+      "name": "Estadio Azteca",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "capacity": 87523,
+      "coordinates": { "lat": 19.3029, "lng": -99.1505 },
+      "role": "Opening match venue",
+      "surface": "Natural grass (hybrid)",
+      "opened": 1966
+    },
+    {
+      "name": "Estadio BBVA",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "capacity": 53500,
+      "coordinates": { "lat": 25.6696, "lng": -100.2448 },
+      "role": "Group stage venue",
+      "surface": "Natural grass",
+      "opened": 2015
+    },
+    {
+      "name": "Estadio Akron",
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "capacity": 49850,
+      "coordinates": { "lat": 20.6823, "lng": -103.4626 },
+      "role": "Group stage venue",
+      "surface": "Natural grass",
+      "opened": 2010
+    }
+  ]
+}

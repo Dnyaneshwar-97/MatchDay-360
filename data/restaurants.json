@@ -1,0 +1,116 @@
+{
+  "food_courts": [
+    {
+      "id": "fc-a",
+      "name": "Food Court A — International Flavors",
+      "location": "West Wing, near Gate A",
+      "node": "Food Court A",
+      "capacity": 200,
+      "current_crowd_pct": 58,
+      "restaurants": [
+        {
+          "name": "Taco Fiesta",
+          "cuisine": "Mexican",
+          "specialty": "Birria tacos, Elote, Horchata",
+          "price_range": "$8 - $18",
+          "wait_time_minutes": 8,
+          "vegetarian": true,
+          "halal": false,
+          "allergen_info": "Contains: dairy, gluten"
+        },
+        {
+          "name": "Burger Junction",
+          "cuisine": "American",
+          "specialty": "Smash burgers, Loaded fries, Milkshakes",
+          "price_range": "$10 - $22",
+          "wait_time_minutes": 12,
+          "vegetarian": true,
+          "halal": false,
+          "allergen_info": "Contains: dairy, gluten, soy"
+        },
+        {
+          "name": "Sushi Express",
+          "cuisine": "Japanese",
+          "specialty": "California rolls, Edamame, Miso soup",
+          "price_range": "$12 - $25",
+          "wait_time_minutes": 6,
+          "vegetarian": true,
+          "halal": false,
+          "allergen_info": "Contains: fish, soy, sesame"
+        },
+        {
+          "name": "Pizza Napoli",
+          "cuisine": "Italian",
+          "specialty": "Margherita pizza, Calzones, Gelato",
+          "price_range": "$9 - $20",
+          "wait_time_minutes": 10,
+          "vegetarian": true,
+          "halal": false,
+          "allergen_info": "Contains: dairy, gluten"
+        }
+      ]
+    },
+    {
+      "id": "fc-b",
+      "name": "Food Court B — Local Favorites",
+      "location": "East Wing, near Gate C",
+      "node": "Food Court B",
+      "capacity": 180,
+      "current_crowd_pct": 42,
+      "restaurants": [
+        {
+          "name": "BBQ Pitmaster",
+          "cuisine": "American BBQ",
+          "specialty": "Brisket sandwich, Pulled pork, Coleslaw",
+          "price_range": "$12 - $24",
+          "wait_time_minutes": 15,
+          "vegetarian": false,
+          "halal": false,
+          "allergen_info": "Contains: gluten, soy"
+        },
+        {
+          "name": "Green Bowl",
+          "cuisine": "Vegan/Vegetarian",
+          "specialty": "Buddha bowls, Smoothies, Acai",
+          "price_range": "$10 - $18",
+          "wait_time_minutes": 5,
+          "vegetarian": true,
+          "halal": true,
+          "allergen_info": "Nut-free options available"
+        },
+        {
+          "name": "Shawarma Station",
+          "cuisine": "Middle Eastern",
+          "specialty": "Chicken shawarma, Falafel wrap, Hummus plate",
+          "price_range": "$9 - $16",
+          "wait_time_minutes": 7,
+          "vegetarian": true,
+          "halal": true,
+          "allergen_info": "Contains: sesame, gluten"
+        },
+        {
+          "name": "Noodle House",
+          "cuisine": "Asian Fusion",
+          "specialty": "Ramen, Pad Thai, Spring rolls",
+          "price_range": "$11 - $20",
+          "wait_time_minutes": 10,
+          "vegetarian": true,
+          "halal": false,
+          "allergen_info": "Contains: soy, gluten, shellfish"
+        }
+      ]
+    }
+  ],
+  "beverage_stands": [
+    {
+      "name": "Hydration Station",
+      "locations": ["Gate A", "Gate B", "Gate C", "Lobby"],
+      "items": ["Water ($4)", "Sports drinks ($6)", "Soda ($5)", "Coffee ($5)", "Hot chocolate ($5)"]
+    },
+    {
+      "name": "Juice Bar",
+      "locations": ["Food Court A", "Food Court B"],
+      "items": ["Fresh OJ ($7)", "Green smoothie ($8)", "Lemonade ($5)", "Coconut water ($6)"]
+    }
+  ]
+}
